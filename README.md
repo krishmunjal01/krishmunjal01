@@ -62,8 +62,6 @@ Currently serving as **Tech Lead** at **IEEE CIS Chandigarh University Student B
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-38BDF8?style=flat-square&logo=tailwindcss)
 ![HTML5](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5)
 ![CSS3](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=flat-square&logo=framer)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square)
 
 ---
 
@@ -72,8 +70,6 @@ Currently serving as **Tech Lead** at **IEEE CIS Chandigarh University Student B
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform)
-![Zod](https://img.shields.io/badge/Zod-3068B7?style=flat-square)
 
 ---
 
@@ -98,7 +94,6 @@ Currently serving as **Tech Lead** at **IEEE CIS Chandigarh University Student B
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
 
 ---
