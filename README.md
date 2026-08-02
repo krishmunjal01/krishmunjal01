@@ -2,18 +2,33 @@
 
 # Hi there, I'm Krish Munjal 👋
 
-### Computer Science Engineering Student • Full Stack Developer • AI Enthusiast
+### Building AI systems that give people their time back.
+
+> *"Good software doesn't just solve problems—it gives people their time back."*
+
+I build products that automate repetitive workflows, improve productivity, and solve real-world problems using AI, modern web technologies, and scalable system design.
 
 <p>
-Building software that solves real-world problems through automation, scalable systems, and modern web technologies.
+
+<a href="https://krishmunjal.dev">
+<img src="https://img.shields.io/badge/🌐_Portfolio-krishmunjal.dev-0A66C2?style=for-the-badge">
+</a>
+
+<a href="https://www.linkedin.com/in/krishmunjal/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+<a href="https://github.com/krishmunjal01">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
+</a>
+
+<a href="mailto:krishmunjal126@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
 </p>
 
-<p>
-<a href="https://krishmunjal.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-krishmunjal.dev-0A66C2?style=for-the-badge"></a>
-<a href="https://www.linkedin.com/in/krishmunjal/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://github.com/krishmunjal01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"></a>
-<a href="mailto:krishmunjal126@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+<img src="https://komarev.com/ghpvc/?username=krishmunjal01&style=for-the-badge&color=blue"/>
 
 </div>
 
@@ -21,17 +36,17 @@ Building software that solves real-world problems through automation, scalable s
 
 # 🚀 About Me
 
-I'm a **Computer Science Engineering** student at **Chandigarh University** passionate about building software that creates real-world impact.
+I'm **Krish**, a Computer Science Engineering student at **Chandigarh University** passionate about building products that automate real-world workflows.
 
-Currently serving as **Tech Lead** at **IEEE CIS Chandigarh University Student Branch**, where I contribute to technical initiatives and develop production-grade web platforms.
+My interests lie in **Full Stack Development, Artificial Intelligence, System Design, and Workflow Automation**. I enjoy turning complex problems into practical software that creates real impact.
 
-I enjoy designing scalable systems, automating repetitive workflows, and turning ideas into products.
+Currently serving as **Tech Lead** at **IEEE CIS Chandigarh University Student Branch**, where I contribute to technical initiatives while building production-grade web platforms and AI-powered applications.
 
 ---
 
 # 💻 Tech Stack
 
-### Languages
+## Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus)
@@ -40,25 +55,29 @@ I enjoy designing scalable systems, automating repetitive workflows, and turning
 
 ---
 
-### Frontend
+## Frontend
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-38BDF8?style=flat-square&logo=tailwindcss)
 ![HTML5](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5)
 ![CSS3](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=flat-square&logo=framer)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square)
 
 ---
 
-### Backend
+## Backend
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
-![REST API](https://img.shields.io/badge/REST-02569B?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform)
+![Zod](https://img.shields.io/badge/Zod-3068B7?style=flat-square)
 
 ---
 
-### Database
+## Database
 
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
@@ -66,7 +85,7 @@ I enjoy designing scalable systems, automating repetitive workflows, and turning
 
 ---
 
-### AI / ML
+## AI / ML
 
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai)
@@ -75,21 +94,34 @@ I enjoy designing scalable systems, automating repetitive workflows, and turning
 
 ---
 
+## Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
+
+---
+
 # 🌟 Featured Projects
 
 ## 🎓 EduAuto Pro
 
-> Multi-tenant SaaS platform that automates academic workflows using OCR, role-based access, and WhatsApp automation.
+**Multi-tenant SaaS platform for academic workflow automation.**
 
-**Highlights**
+### Highlights
 
 - OCR-powered result processing
 - Multi-tenant architecture
-- Attendance automation
-- Timetable Management
-- Leave Management
-- Parent Notifications
+- Role-Based Access Control
+- WhatsApp automation
+- Attendance & Timetable Management
+- Parent Notification System
 - Audit Logging
+
+### Impact
+
+✅ Reduces manual work by **up to 90%**
 
 **Tech**
 
@@ -103,17 +135,17 @@ AI-powered workflow automation system for bulk certificate generation and distri
 
 ### Impact
 
-✅ Generated & emailed **150+ certificates**
+✅ Automated generation and email delivery of **150+ certificates**
 
-✅ Used in live IEEE events
+✅ Successfully used during live IEEE events
 
-✅ Reduced manual workload significantly
+✅ Reduced manual workload through workflow automation
 
 ---
 
 ## 🌐 IEEE CIS CUSB Website
 
-Contributed to the official IEEE CIS Chandigarh University Student Branch website by developing production-ready pages and reusable UI components.
+Developed production-ready pages, reusable UI components, animations, and responsive layouts for the official IEEE CIS Chandigarh University Student Branch website.
 
 **Tech**
 
@@ -127,29 +159,29 @@ WhatsApp-based customer workflow automation platform for small businesses.
 
 ### Features
 
-- Product Browsing
-- Order Placement
-- Customer Support
-- Demand Analytics
+- Customer Workflow Automation
+- Order Management
 - Business Dashboard
+- Demand Analytics
+- WhatsApp API Integration
 
 ---
 
 # 🏆 Achievements
 
-🏅 Tech Lead — IEEE CIS Chandigarh University Student Branch
+🥇 Tech Lead — IEEE CIS Chandigarh University Student Branch
+
+🥈 Filed **3 Patent Applications**
+
+🥉 Research Paper under Conference Review
 
 🏅 Zenith Volunteer Award
-
-🏅 Filed **3 Patent Applications**
-
-🏅 Research Paper under Conference Review
-
-🏅 AIR 1632 — Naukri Campus Aptitude Test
 
 🏅 EY Techathon Round 2
 
 🏅 State-Level OpenAI Buildathon Qualifier
+
+🏅 AIR 1632 — Naukri Campus Aptitude Test
 
 🏅 Smart India Hackathon Internal Round
 
@@ -159,19 +191,19 @@ WhatsApp-based customer workflow automation platform for small businesses.
 
 ### Sleep Apnea Detection using Machine Learning-Based Ensemble Model
 
-Conference paper currently under review.
+**Conference Paper (Under Review)**
 
 ---
 
 # 🚧 Currently Building
 
-🌐 Official IEEE Chandigarh University Student Branch Website
+🚀 Official IEEE Chandigarh University Website (Next.js)
 
-🤖 AI-powered Workflow Automation
+🤖 AI Workflow Automation Tools
 
-📚 System Design Skills
+⚙️ Advanced System Design
 
-💡 Open Source Contributions
+🌍 Open Source Projects
 
 ---
 
@@ -179,7 +211,21 @@ Conference paper currently under review.
 
 <div align="center">
 
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=krishmunjal01&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishmunjal01&layout=compact&theme=tokyonight&hide_border=true"/>
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishmunjal01&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=krishmunjal01&theme=tokyonight&no-frame=true&row=2&column=4"/>
 
 </div>
 
@@ -187,11 +233,11 @@ Conference paper currently under review.
 
 # 🌱 Currently Learning
 
-- Advanced React & Next.js
 - System Design
+- Distributed Systems
 - Cloud Computing
-- DevOps
-- Artificial Intelligence
+- AI Engineering
+- Next.js Performance Optimization
 
 ---
 
@@ -213,8 +259,6 @@ https://linkedin.com/in/krishmunjal
 
 <div align="center">
 
-### ⭐ "Building products that solve problems, not just projects that demonstrate code."
-
-<img src="https://komarev.com/ghpvc/?username=krishmunjal01&style=for-the-badge&color=blue"/>
+### ⭐ Building products that solve problems, not just projects that demonstrate code.
 
 </div>
