@@ -206,23 +206,12 @@ WhatsApp-based customer workflow automation platform for small businesses.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=krishmunjal01&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishmunjal01&layout=compact&theme=tokyonight&hide_border=true"/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishmunjal01&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=krishmunjal01&theme=tokyonight&no-frame=true&row=2&column=4"/>
-
-</div>
 
 ---
 
