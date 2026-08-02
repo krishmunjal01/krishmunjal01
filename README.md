@@ -179,10 +179,6 @@ Conference paper currently under review.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=krishmunjal01&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishmunjal01&layout=compact&theme=tokyonight&hide_border=true"/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishmunjal01&theme=tokyonight&hide_border=true"/>
 
 </div>
