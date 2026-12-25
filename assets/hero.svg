@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">Krish Munjal — developer workspace</title>
+<desc id="desc">Personal terminal-inspired introduction with an animated command panel showcasing projects, measurable impact and research.</desc>
+<defs>
+ <clipPath id="frame"><rect x="1" y="1" width="998" height="348" rx="12"/></clipPath>
+ <style>
+  text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+  .muted{fill:#91a198}.white{fill:#e6eee9}.green{fill:#a2d9ac}.dim{fill:#718278}.bright{fill:#c2efbd}
+ </style>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="350" fill="#101512"/>
+ <rect x="1" y="1" width="998" height="348" rx="12" fill="none" stroke="#344139" stroke-width="2"/>
+ <rect width="1000" height="42" fill="#1b241e"/>
+ <path d="M0 42H1000" stroke="#35423a"/>
+ <circle cx="22" cy="21" r="5" fill="#bd756e"/>
+ <circle cx="40" cy="21" r="5" fill="#c5ad6d"/>
+ <circle cx="58" cy="21" r="5" fill="#80b38a"/>
+ <text x="500" y="25" text-anchor="middle" font-size="12" class="muted">krish@workspace: ~</text>
+ <text x="977" y="25" text-anchor="end" font-size="11" class="dim">zsh</text>
+ <path d="M527 63V329" stroke="#293a2f"/>
+ <g>
+  <text x="34" y="80" font-size="14" class="green">krish@dev<tspan class="muted">:</tspan><tspan fill="#e6eee9">~</tspan><tspan class="muted">$</tspan><tspan x="143" class="white">whoami</tspan></text>
+  <text x="31" y="145" font-size="52" font-weight="700" class="white" letter-spacing="-2">Krish Munjal<tspan class="green">.</tspan></text>
+  <text x="34" y="181" font-size="16" class="green">Full-stack development · Systems · AI</text>
+  <text x="34" y="213" font-size="14" class="muted">B.E. Computer Science &amp; Engineering</text>
+  <text x="34" y="235" font-size="14" class="muted">Chandigarh University</text>
+  <path d="M34 257H493" stroke="#293a2f"/>
+  <circle cx="39" cy="283" r="4" fill="#99d3a9"/>
+  <text x="53" y="287" font-size="13" class="white">Open to software engineering internships</text>
+  <text x="34" y="315" font-size="13" class="dim">~/portfolio <tspan class="green">krishmunjal.dev</tspan></text>
+ </g>
+ <rect x="550" y="64" width="428" height="264" rx="7" fill="#131e17" stroke="#304036"/>
+ <text x="570" y="87" font-size="11" class="dim" letter-spacing="1.1">WORKSPACE</text>
+ <path d="M570 97H958" stroke="#293a2f"/>
+ <g id="dynamic-content"><text x="570" y="126" font-size="14" class="green">$ <tspan class="white">ls ./projects</tspan></text><text x="570" y="158" font-size="13" class="bright" font-weight="600">ieee-cusb/</text><text x="726" y="158" font-size="12" class="muted">Production platform</text><text x="570" y="184" font-size="13" class="bright" font-weight="600">netsense/</text><text x="726" y="184" font-size="12" class="muted">Multi-WAN gateway</text><text x="570" y="210" font-size="13" class="bright" font-weight="600">eduauto/</text><text x="726" y="210" font-size="12" class="muted">Academic SaaS</text><text x="570" y="236" font-size="13" class="bright" font-weight="600">urban-eye/</text><text x="726" y="236" font-size="12" class="muted">AI + geospatial</text><text x="570" y="262" font-size="13" class="bright" font-weight="600">certifyai/</text><text x="726" y="262" font-size="12" class="muted">Document automation</text><path d="M570 290H958" stroke="#293a2f"/><text x="570" y="309" font-size="11" class="dim">5 selected engineering projects</text></g>
+</g>
+</svg>
