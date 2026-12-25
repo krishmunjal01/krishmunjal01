@@ -1,246 +1,45 @@
-<div align="center">
-
-# Hi there, I'm Krish Munjal 👋
-
-### Building AI systems that give people their time back.
-
-> *"Good software doesn't just solve problems—it gives people their time back."*
-
-I build products that automate repetitive workflows, improve productivity, and solve real-world problems using AI, modern web technologies, and scalable system design.
-
-<p>
-
-<a href="https://krishmunjal.dev">
-<img src="https://img.shields.io/badge/🌐_Portfolio-krishmunjal.dev-0A66C2?style=for-the-badge">
+<div align="center"><a href="https://krishmunjal.dev">
+  <img width="100%" src="./assets/hero.gif" alt="Krish Munjal | Full-stack engineering, systems and applied AI | IEEE CUSB Webmaster | 1,559 active accounts, 880+ event attendees, 500+ certificates and 12 access roles"/>
 </a>
-
-<a href="https://www.linkedin.com/in/krishmunjal/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://github.com/krishmunjal01">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
-</a>
-
-<a href="mailto:krishmunjal126@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=krishmunjal01&style=for-the-badge&color=blue"/>
-
+Portfolio  ·  LinkedIn  ·  Repositories  ·  Email
 </div>
-
----
-
-# 🚀 About Me
-
-I'm **Krish**, a Computer Science Engineering student at **Chandigarh University** passionate about building products that automate real-world workflows.
-
-My interests lie in **Full Stack Development, Artificial Intelligence, System Design, and Workflow Automation**. I enjoy turning complex problems into practical software that creates real impact.
-
-Currently serving as **Tech Lead** at **IEEE CIS Chandigarh University Student Branch**, where I contribute to technical initiatives while building production-grade web platforms and AI-powered applications.
-
----
-
-# 💻 Tech Stack
-
-## Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript)
-
----
-
-## Frontend
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38BDF8?style=flat-square&logo=tailwindcss)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3)
-
----
-
-## Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
-
----
-
-## Database
-
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase)
-
----
-
-## AI / ML
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai)
-![OCR](https://img.shields.io/badge/OCR-4285F4?style=flat-square)
-![YOLO](https://img.shields.io/badge/YOLO-AI-blue?style=flat-square)
-
----
-
-## Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)
-
----
-
-# 🌟 Featured Projects
-
-## 🎓 EduAuto Pro
-
-**Multi-tenant SaaS platform for academic workflow automation.**
-
-### Highlights
-
-- OCR-powered result processing
-- Multi-tenant architecture
-- Role-Based Access Control
-- WhatsApp automation
-- Attendance & Timetable Management
-- Parent Notification System
-- Audit Logging
-
-### Impact
-
-✅ Reduces manual work by **up to 90%**
-
-**Tech**
-
-React • Node.js • Python • Prisma • OCR • WhatsApp API
-
----
-
-## 📜 CertifyAI
-
-AI-powered workflow automation system for bulk certificate generation and distribution.
-
-### Impact
-
-✅ Automated generation and email delivery of **150+ certificates**
-
-✅ Successfully used during live IEEE events
-
-✅ Reduced manual workload through workflow automation
-
----
-
-## 🌐 IEEE CIS CUSB Website
-
-Developed production-ready pages, reusable UI components, animations, and responsive layouts for the official IEEE CIS Chandigarh University Student Branch website.
-
-**Tech**
-
-Next.js • TypeScript • Tailwind CSS • Three.js • Framer Motion • Supabase
-
----
-
-## 🛒 Dukaan Dost
-
-WhatsApp-based customer workflow automation platform for small businesses.
-
-### Features
-
-- Customer Workflow Automation
-- Order Management
-- Business Dashboard
-- Demand Analytics
-- WhatsApp API Integration
-
----
-
-# 🏆 Achievements
-
-🥇 Tech Lead — IEEE CIS Chandigarh University Student Branch
-
-🥈 Filed **3 Patent Applications**
-
-🥉 Research Paper under Conference Review
-
-🏅 Zenith Volunteer Award
-
-🏅 EY Techathon Round 2
-
-🏅 State-Level OpenAI Buildathon Qualifier
-
-🏅 AIR 1632 — Naukri Campus Aptitude Test
-
-🏅 Smart India Hackathon Internal Round
-
----
-
-# 📖 Research
-
-### Sleep Apnea Detection using Machine Learning-Based Ensemble Model
-
-**Conference Paper (Under Review)**
-
----
-
-# 🚧 Currently Building
-
-🚀 Official IEEE Chandigarh University Website (Next.js)
-
-🤖 AI Workflow Automation Tools
-
-⚙️ Advanced System Design
-
-🌍 Open Source Projects
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=krishmunjal01&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-
-# 🌱 Currently Learning
-
-- System Design
-- Distributed Systems
-- Cloud Computing
-- AI Engineering
-- Next.js Performance Optimization
-
----
-
-# 🤝 Let's Connect
-
-📧 **Email**
-
-krishmunjal126@gmail.com
-
-🌐 **Portfolio**
-
-https://krishmunjal.dev
-
-💼 **LinkedIn**
-
-https://linkedin.com/in/krishmunjal
-
----
-
-<div align="center">
-
-### ⭐ Building products that solve problems, not just projects that demonstrate code.
-
-</div>
+I’m a Computer Science Engineering student at Chandigarh University and the Webmaster of IEEE CUSB. I enjoy owning the entire development process, from frontend interaction and backend architecture to deployment, automation and reliability.
+
+I’m interested in software engineering internships where I can contribute to real products and grow as a systems-oriented developer.
+In production
+IEEE CUSB — Digital Operations Platform
+Designed and developed independently. The official website and internal operating platform for the IEEE Chandigarh University Student Branch.
+- 1,559 active accounts · 12 hierarchical roles — public website, personalized dashboards, role-based access control and row-level security.
+- 3 events · 880+ attendees · 500+ certificates — registrations, mobile QR attendance, bulk certificate generation and personalized email delivery.
+- Internal approvals, tasks, meetings, real-time chat, automated notifications, member verification and an SOP assistant using retrieval-augmented generation (RAG).
+React 19 TypeScript TanStack Start PostgreSQL Supabase Groq pgvector
+
+Live platform · Repository
+Selected engineering work
+Project	What I built
+NetSense	Co-developed a multi-WAN gateway supporting Ethernet, 5G and Wi-Fi with sub-15 ms Layer 3 failover in hardware testing. Implemented link-health scoring, telemetry and fault injection; validated 18 passing unit tests. First prize, Graviton 2026 — ₹75,000 team prize.
+EduAuto — School Management Platform	Multi-tenant academic SaaS with isolated school data, RBAC, attendance, timetable conflict detection and audit logs. The OCR result-processing workflow reduces estimated manual effort by ~80%, with human verification. Live demo
+Urban Eye	Co-developed an AI-powered road intelligence prototype for BEL's SIH26124, combining geospatial correlation, telemetry and road-health scoring with a digital twin simulating 12 buses across four road corridors. Live demo
+CertifyAI	Template-based certificate generation, Excel imports, manual review, ZIP exports and personalized email distribution. Integrated into IEEE CUSB and used to deliver 500+ certificates.
+Dukaan Dost	Python-based retail workflow prototype for order management, itemized billing and inventory tracking for small shops.
+Freelance work
+Built responsive web platforms for Minoti Memorials and Universal Educational & Charitable Trust, including volunteer and CSR inquiry workflows, galleries and donation pledges. Payment gateway integration for UE&CT is in progress.
+Research & intellectual property
+- Sleep apnea detection using ensemble machine learning — virtually presented at the International Arab Conference on Information Technology (ACIT 2026). SVM–XGBoost ensemble achieved 95.67% held-out segment-level test accuracy; publication pending.
+- IoT and drone-based disaster detection and rescue assistance — co-inventor, published patent application; examination pending.
+- Currently exploring wearable intrapartum monitoring and satellite trajectory prediction for conjunction assessment in Low Earth Orbit.
+Technical toolkit
+Area	Technologies
+Languages	JavaScript · TypeScript · Python · C++ · Java
+Frontend	React · Next.js · TanStack Start · Tailwind CSS · HTML · CSS
+Backend	Node.js · Express · FastAPI · Nitro · REST APIs · WebSockets
+Data & infrastructure	PostgreSQL · Supabase · SQLite · Prisma · Drizzle · Vercel
+AI & systems	Machine learning · OCR · RAG · YOLO · PCA · Groq · pgvector · Networking
+Development	Git · GitHub · Postman · PowerShell · Vitest
+Leadership & recognition
+- Webmaster, IEEE CUSB — September 2026–present; previously Tech Lead, IEEE CIS CUSB (April–September 2026).
+- 1st Prize, Graviton 2026 at CGC University — ₹75,000 team prize for NetSense.
+- Top 5, Code Yudh 2026 at Chandigarh University.
+- Zenith Volunteer Award, IEEE CUSB (May 2026).
+- Oracle Cloud Infrastructure: AI Foundations Associate and Generative AI Professional.
+If a project catches your eye, the best place to start is the IEEE CUSB repository or browse my other repositories.
