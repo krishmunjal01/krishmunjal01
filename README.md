@@ -14,7 +14,7 @@
 <div align="center">
 <a href="https://ieeecusb.in"><img width="100%" src="./assets/ieee-cusb.png" alt="IEEE CUSB Digital Operations Platform. Independently developed. 1,559 active accounts, 880+ attendees, 500+ certificates delivered, 12 roles. QR attendance, RBAC, internal workflows, RAG and automation."/></a>
 
-<a href="https://ieeecusb.in">Live platform</a> · <a href="https://github.com/krishmunjal01/IEEE_CUSB_Website">Source code</a>
+<a href="https://ieeecusb.in">Live platform</a>
 
 <img width="49%" src="./assets/netsense.png" alt="NetSense. Multi-WAN edge gateway; sub-15 ms tested Layer 3 failover; 18 passing tests; Graviton 2026 first prize, INR 75,000 team prize."/>
 <a href="https://github.com/krishmunjal01/EduAuto"><img width="49%" src="./assets/eduauto.png" alt="EduAuto. Multi-tenant school SaaS, OCR result automation, estimated 80% reduction in manual effort, RBAC, timetables and attendance."/></a>
