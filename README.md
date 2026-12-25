@@ -12,17 +12,19 @@
 ## Selected engineering work
 
 <div align="center">
-<a href="https://ieeecusb.in"><img width="100%" src="./assets/ieee-cusb.png" alt="IEEE CUSB Digital Operations Platform. Independently developed. 1,559 active accounts, 880+ attendees, 500+ certificates delivered, 12 roles. QR attendance, RBAC, internal workflows, RAG and automation."/></a>
+<a href="https://ieeecusb.in"><img width="100%" src="./assets/ieee-cusb.gif" alt="IEEE CUSB Digital Operations Platform. Independently developed. 1,559 active accounts, 880+ attendees, 500+ certificates delivered, 12 roles. QR attendance, RBAC, internal workflows, RAG and automation."/></a>
 
-<a href="https://ieeecusb.in">Live platform</a>
+<a href="https://ieeecusb.in"><img width="17%" src="./assets/link-live.png" alt="Live platform"/></a>
 
-<img width="49%" src="./assets/netsense.png" alt="NetSense. Multi-WAN edge gateway; sub-15 ms tested Layer 3 failover; 18 passing tests; Graviton 2026 first prize, INR 75,000 team prize."/>
-<a href="https://github.com/krishmunjal01/EduAuto"><img width="49%" src="./assets/eduauto.png" alt="EduAuto. Multi-tenant school SaaS, OCR result automation, estimated 80% reduction in manual effort, RBAC, timetables and attendance."/></a>
+<img width="49%" src="./assets/netsense.gif" alt="NetSense. Multi-WAN edge gateway; sub-15 ms tested Layer 3 failover; 18 passing tests; Graviton 2026 first prize, INR 75,000 team prize."/>
+<a href="https://github.com/krishmunjal01/EduAuto"><img width="49%" src="./assets/eduauto.gif" alt="EduAuto. Multi-tenant school SaaS, OCR result automation, estimated 80% reduction in manual effort, RBAC, timetables and attendance."/></a>
 
-<a href="https://github.com/krishmunjal01/Urban_Eye"><img width="49%" src="./assets/urban-eye.png" alt="Urban Eye. AI-powered urban road intelligence; digital twin with 12 buses across four corridors; Top 5, Code Yudh 2026."/></a>
-<img width="49%" src="./assets/certifyai.png" alt="CertifyAI. Template-based bulk certificate automation; 500+ certificates generated and delivered; Excel import, review, ZIP export and email."/>
+<a href="https://github.com/krishmunjal01/Urban_Eye"><img width="49%" src="./assets/urban-eye.gif" alt="Urban Eye. AI-powered urban road intelligence; digital twin with 12 buses across four corridors; Top 5, Code Yudh 2026."/></a>
+<img width="49%" src="./assets/certifyai.gif" alt="CertifyAI. Template-based bulk certificate automation; 500+ certificates generated and delivered; Excel import, review, ZIP export and email."/>
 
-<a href="https://edu-auto.vercel.app/">EduAuto demo</a> · <a href="https://sih-2026-beta-flame.vercel.app/">Urban Eye demo</a> · <a href="https://github.com/krishmunjal01/Dukaan-Dost">Dukaan Dost</a>
+<a href="https://edu-auto.vercel.app/"><img width="17%" src="./assets/link-eduauto-demo.png" alt="EduAuto demo"/></a>
+<a href="https://urban-eye-by-n2i.vercel.app/"><img width="17%" src="./assets/link-urban-eye-demo.png" alt="Urban Eye demo"/></a>
+<a href="https://github.com/krishmunjal01/Dukaan-Dost"><img width="17%" src="./assets/link-dukaan.png" alt="Dukaan Dost"/></a>
 
 </div>
 
@@ -45,28 +47,17 @@
 
 <img width="100%" src="./assets/recognition.png" alt="Graviton 2026 first prize, INR 75,000 team prize; Code Yudh 2026 Top 5; Zenith Volunteer Award, IEEE CUSB. Webmaster September 2026 to present; former CIS Tech Lead April to September 2026. Oracle OCI AI Foundations Associate and Generative AI Professional."/>
 
-<details>
-<summary>More about my engineering work</summary>
 
-### Projects
 
-- **IEEE CUSB:** Designed and developed the full-stack public website and operational workspace. Registration and QR attendance across 3 events, bulk certificates via CertifyAI, multi-stage approvals, task assignment, real-time chat, membership verification, indexed PostgreSQL search and an SOP RAG assistant.
-- **NetSense:** Co-developed Ethernet, 5G and Wi-Fi failover; link-health scoring, hysteresis, telemetry and fault injection.
-- **EduAuto:** Multi-tenant academic SaaS with JWT authentication, human-verified OCR, student identity, timetable conflict detection, attendance, leave workflows, notifications and audit logging.
-- **Urban Eye:** Co-developed a prototype for BEL SIH26124 with telemetry ingestion, multi-bus verification, geospatial event correlation and road-health scoring.
-- **CertifyAI:** Reusable certificate templates, field placement, Excel import, manual review, ZIP exports and individual email attachments.
-- **Dukaan Dost:** Python-based retail order processing, itemized billing and inventory tracking prototype.
+## Development activity
 
-### Research
-
-- Sleep apnea ensemble machine learning paper presented virtually at the International Arab Conference on Information Technology (ACIT 2026); publication pending.
-- Co-inventor of an IoT and drone-based disaster detection and automated rescue assistance system; published patent application, examination pending.
-- Current research: wearable intrapartum monitoring and satellite trajectory prediction for conjunction assessment in Low Earth Orbit.
-
-</details>
+<div align="center">
+<a href="https://github.com/krishmunjal01"><img width="100%" src="https://streak-stats.demolab.com/?user=krishmunjal01&amp;background=141310&amp;border=41392c&amp;stroke=41392c&amp;ring=d8b477&amp;fire=d8b477&amp;currStreakNum=f5f0e7&amp;sideNums=f5f0e7&amp;currStreakLabel=d8b477&amp;sideLabels=d8b477&amp;dates=b7ac99&amp;border_radius=10&amp;card_width=1000&amp;card_height=180&amp;timezone=Asia%2FKolkata&amp;short_numbers=false&amp;hide_border=false" alt="GitHub activity: total contributions, current contribution streak and longest contribution streak for krishmunjal01."/></a>
+</div>
 
 <div align="center">
 
-[Explore my repositories](https://github.com/krishmunjal01?tab=repositories) · [Visit my portfolio](https://krishmunjal.dev)
+<a href="./ENGINEERING.md"><img width="19%" src="./assets/link-engineering.png" alt="Engineering notes"/></a>
+<a href="https://github.com/krishmunjal01?tab=repositories"><img width="19%" src="./assets/link-repositories.png" alt="Explore repositories"/></a>
 
 </div>
